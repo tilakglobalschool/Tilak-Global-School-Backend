@@ -82,6 +82,10 @@ const BLOCKS = [
   // ABOUT PAGE
   // ══════════════════════════════════════════════════════════════════════════
 
+  // ══════════════════════════════════════════════════════════════════════════
+  // ABOUT PAGE
+  // ══════════════════════════════════════════════════════════════════════════
+
   // Who We Are
   {
     key:     'about.intro.body',
@@ -90,6 +94,16 @@ const BLOCKS = [
     label:   'Who We Are — Body Text',
     type:    'richtext',
     value:   'Tilak Global School is an English-medium, co-educational CBSE school offering classes from Nursery to XII at Bindayaka, Mukandpura Road, Jaipur. It is another venture of the Tilak Group, which also runs Tilak Public School at Triveni Nagar, Jaipur.\n\nFollowing the NCERT/CBSE syllabus, we take a holistic and constructivist approach to learning, giving every child equal educational and developmental opportunities in a stress-free, family-like environment.\n\nOur focus is on building strong character, confidence and lifelong learning habits so that every student is ready to meet a changing world.',
+  },
+
+  // Chairman's Full Message (Director's Message page)
+  {
+    key:     'about.chairman.fullMessage',
+    page:    'about',
+    section: 'chairman',
+    label:   "Chairman's Full Message",
+    type:    'richtext',
+    value:   "Dear Parents, Students, and Well-Wishers,\n\nIt gives me immense pleasure to welcome you to Tilak Global School, a place where young minds are nurtured, dreams are encouraged, and every child is inspired to discover their true potential.\n\nI firmly believe that education is not merely about acquiring knowledge or achieving academic excellence; it is about shaping character, instilling values, and preparing young individuals to face life's challenges with confidence, compassion, and integrity.\n\nAt Tilak Global School, our vision is to create a nurturing and progressive learning environment where tradition meets innovation, knowledge inspires creativity, and values build character. We strive to provide holistic education that promotes intellectual curiosity, emotional well-being, leadership, and a strong sense of social responsibility.\n\nIn today's rapidly evolving world, we are committed to embracing modern teaching methodologies and innovative learning experiences while remaining deeply rooted in our cultural heritage and moral values.\n\nI strongly believe that every child possesses unique talents and limitless possibilities. Our responsibility is to recognize those abilities, encourage their growth, and empower each student to become a confident, responsible, and compassionate individual.\n\nTogether with our dedicated educators and supportive parents, we aspire to build not just successful students, but thoughtful individuals and responsible citizens who will contribute meaningfully to society and the nation.\n\nLet us continue this beautiful journey of learning, growth, and excellence together.",
   },
 
   // Vision, Mission, Values
