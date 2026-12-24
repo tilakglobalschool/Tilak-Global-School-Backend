@@ -96,6 +96,16 @@ const BLOCKS = [
     value:   'Tilak Global School is an English-medium, co-educational CBSE school offering classes from Nursery to XII at Bindayaka, Mukandpura Road, Jaipur. It is another venture of the Tilak Group, which also runs Tilak Public School at Triveni Nagar, Jaipur.\n\nFollowing the NCERT/CBSE syllabus, we take a holistic and constructivist approach to learning, giving every child equal educational and developmental opportunities in a stress-free, family-like environment.\n\nOur focus is on building strong character, confidence and lifelong learning habits so that every student is ready to meet a changing world.',
   },
 
+  // Director's Full Message (separate from Chairman)
+  {
+    key:     'about.director.fullmessage',
+    page:    'about',
+    section: 'director',
+    label:   "Director's Full Message",
+    type:    'richtext',
+    value:   "Dear Parents, Students, and Well-Wishers,\n\nIt gives me immense pleasure to welcome you to Tilak Global School, a place where young minds are nurtured, dreams are encouraged, and every child is inspired to discover their true potential.\n\nI firmly believe that education is not merely about acquiring knowledge or achieving academic excellence; it is about shaping character, instilling values, and preparing young individuals to face life's challenges with confidence, compassion, and integrity.\n\nAt Tilak Global School, our vision is to create a nurturing and progressive learning environment where tradition meets innovation, knowledge inspires creativity, and values build character.\n\nTogether with our dedicated educators and supportive parents, we aspire to build not just successful students, but thoughtful individuals and responsible citizens.\n\nLet us continue this beautiful journey of learning, growth, and excellence together.",
+  },
+
   // Chairman's Full Message (Director's Message page)
   {
     key:     'about.chairman.fullMessage',
