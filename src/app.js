@@ -27,6 +27,7 @@ import { publicFeeRouter,         adminFeeRouter         } from './routes/fee.ro
 import { publicFaqRouter,         adminFaqRouter         } from './routes/faq.routes.js';
 import { publicSettingsRouter,    adminSettingsRouter    } from './routes/settings.routes.js';
 import { publicSectionImagesRouter, adminImageAssignmentRouter } from './routes/imageAssignment.routes.js';
+import { publicUpcomingEventsRouter, adminUpcomingEventsRouter } from './routes/upcomingEvent.routes.js';
 import { publicContactRouter,     adminContactRouter     } from './routes/contact.routes.js';
 
 import { notFound }          from './middleware/notFound.js';
@@ -117,6 +118,7 @@ app.use('/api/settings',     publicSettingsRouter);
 app.use('/api/contact',           publicContactRouter);
 app.use('/api/applications',      publicApplicationRouter);
 app.use('/api/section-images',    publicSectionImagesRouter);
+app.use('/api/upcoming-events',   publicUpcomingEventsRouter);
 
 // Admin (auth enforced inside each router)
 app.use('/api/admin/users',        userRouter);
@@ -131,6 +133,7 @@ app.use('/api/admin/faqs',         adminFaqRouter);
 app.use('/api/admin/settings',          adminSettingsRouter);
 app.use('/api/admin/contact',           adminContactRouter);
 app.use('/api/admin/image-assignments', adminImageAssignmentRouter);
+app.use('/api/admin/upcoming-events',   adminUpcomingEventsRouter);
 
 // ── 404 + global error handler (must be last) ─────────────────────────────────
 app.use(notFound);
